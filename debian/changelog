@@ -1,3 +1,9 @@
+dtk6log (0.0.8) unstable; urgency=medium
+
+  * Release 0.0.8
+
+ --  Nils <nils@example.com>  Fri, 08 May 2026 10:00:00 +0000
+
 dtk6log (0.0.7) unstable; urgency=medium
 
   * Release 0.0.7
@@ -33,3 +39,4 @@ dtk6log (0.0.1) unstable; urgency=medium
   * release 0.0.1
 
  -- Mike Chen <chenke@deepin.org>  Fri, 05 Jul 2024 15:41:59 +0800
+
